@@ -60,3 +60,4 @@ Integration with sensors for real-time input.
 
 📜 License
 This project is licensed under the MIT License.
+GET THE DATA
